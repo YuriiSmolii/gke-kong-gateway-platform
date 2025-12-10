@@ -1,0 +1,37 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.cursor/
+*.swp
+*.swo
+
+# Logs & temp files
+*.log
+*.tmp
+*.bak
+
+# Terraform (for infra/gke/)
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+*.terraform.lock.hcl
+*.tfvars
+*.tfvars.json
+
+# Helm
+*.tgz
+chart.lock
+
+kubeconfig
+kubeconfig-*
+
+*credentials.json
+*sa-key.json
+
+# Local tools
+.env
+.env.*
+coverage/
